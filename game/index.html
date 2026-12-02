@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Patch Garden — a little gardening game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e9e2cd;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: min(1000px, 96vw);
+    height: auto;
+    aspect-ratio: 1000 / 660;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(59, 49, 37, 0.25);
+    background: #f6f1e3;
+    touch-action: manipulation;
+  }
+  .hint {
+    color: #7a6c55;
+    font-size: 13px;
+    text-align: center;
+    max-width: 1000px;
+  }
+  .hint b { color: #3b3125; }
+</style>
+</head>
+<body>
+  <canvas id="game" width="1000" height="660"></canvas>
+  <p class="hint"><b>Sunny Patch Garden</b> — plant seeds, water the beds, squash pests, harvest ripe
+  crops and earn <b>500 coins</b> before Autumn ends. Click a bed or use keys
+  <b>1–4</b> seeds, <b>W</b> water, <b>H</b> harvest, <b>X</b> shovel, <b>Space</b> end day, <b>P</b> pause.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
